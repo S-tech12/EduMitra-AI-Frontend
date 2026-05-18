@@ -24,3 +24,21 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Global Pointer Cursor for Interactive Elements */
+button, 
+a, 
+input[type="submit"], 
+input[type="button"],
+select,
+[role="button"],
+.cursor-interactive {
+  cursor: pointer !important;
+}
+
+/* Reusable Glassmorphism Utility */
+.glass {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
